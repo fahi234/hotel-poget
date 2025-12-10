@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+    <!-- navber -->
+     <div class="navbar bg-blue-900 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-blue-900 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="rooms.html">rooms</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="bolg.html">Blog</a></li>
+        <li><a href="contect.html" >Contact</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl ">Hotel Booking</a>
+  </div>
+  <div class="navbar-center hidden lg:flex ">
+    <ul class="menu menu-horizontal px-1 ">
+     <li><a href="index.html">Home</a></li>
+        <li ><a href="about.html">About</a></li>
+        <li><a href="rooms.html">rooms</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="bolg.html">Blog</a></li>
+        <li><a href="contect.html" >Contact</a></li>
+    </ul>
+  </div>
+ 
+</div>
+<!-- navber and -->
+   <section class="relative h-[45vh] w-full">
+    <img
+      src="asst/hotel 6.jpg"
+      class="absolute inset-0 w-full h-full object-cover brightness-75"
+      alt="Contact Banner"
+    />
+    <div class="absolute inset-0 flex justify-center items-center">
+      <h1 class="text-5xl md:text-6xl text-white font-bold drop-shadow-lg">
+        Contact Us
+      </h1>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="py-20 px-6 max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+
+    <!-- LEFT: CONTACT FORM -->
+    <div class="bg-white p-8 rounded-xl shadow">
+      <h2 class="text-3xl font-bold mb-6">Send Us a Message</h2>
+
+      <form class="space-y-5">
+        <div>
+          <label class="block text-sm font-semibold mb-1">Name</label>
+          <input type="text"
+                 class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 outline-none">
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold mb-1">Email</label>
+          <input type="email"
+                 class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 outline-none">
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold mb-1">Subject</label>
+          <input type="text"
+                 class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 outline-none">
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold mb-1">Message</label>
+          <textarea rows="5"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 outline-none"></textarea>
+        </div>
+
+        <button type="submit"
+                class="w-full bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700 font-semibold">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+    <!-- RIGHT: CONTACT INFO -->
+    <div class="space-y-10">
+
+      <!-- DIRECT INFO -->
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+        <p class="text-gray-600 mb-4">
+          We're here to help! Reach out to us for any inquiries or booking support.
+        </p>
+
+        <div class="space-y-3 text-gray-700">
+          <p><strong>📞 Phone:</strong> +1 234 567 890</p>
+          <p><strong>📧 Email:</strong> support@stayease.com</p>
+          <p><strong>📍 Address:</strong> 123 StayEase Avenue, Downtown City</p>
+        </div>
+      </div>
+
+      <!-- BUSINESS HOURS -->
+      <div>
+        <h3 class="text-2xl font-semibold mb-3">Business Hours</h3>
+        <ul class="text-gray-700 space-y-1">
+          <li>Monday – Friday: 8:00 AM – 10:00 PM</li>
+          <li>Saturday: 9:00 AM – 8:00 PM</li>
+          <li>Sunday: 10:00 AM – 6:00 PM</li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL MEDIA -->
+      <div>
+        <h3 class="text-2xl font-semibold mb-3">Connect With Us</h3>
+        <div class="flex gap-5 text-3xl text-indigo-600">
+          <a href="#" class="hover:text-indigo-800"></a>
+          <a href="#" class="hover:text-indigo-800"></a>
+          <a href="#" class="hover:text-indigo-800"></a>
+          <a href="#" class="hover:text-indigo-800"></a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- GOOGLE MAP -->
+  <section class="px-6 pb-20">
+    <div class="max-w-7xl mx-auto rounded-xl overflow-hidden shadow-lg">
+      <iframe
+        width="100%"
+        height="400"
+        loading="lazy"
+        style="border:0"
+        allowfullscreen
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8430795328396!2d144.9537363153164!3d-37.81627927975139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43d1c3bf6f%3A0x2e4aa0e9d35d3c51!2sHotel!5e0!3m2!1sen!2s!4v1614824861900!5m2!1sen!2s">
+      </iframe>
+    </div>
+  </section>
+
+
+
+
+ <!-- footer -->
+  <footer class="footer sm:footer-horizontal footer-center bg-blue-900 text-base-content p-4">
+  <aside>
+    <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
+  </aside>
+</footer>
+  <!-- footer and -->
+</body>
+</html>
